@@ -1,0 +1,44 @@
+id,livre_id,position,toko,avant_propos,titre,audio
+1,1,1,,1,Ala sarona,assets/audio/chapitre0.aac
+2,1,2,1,,Ny nandravana an'i Jerosalema,assets/audio/chapitre1.aac
+3,1,3,2,,Ny fanenjehana tamin'ireo taonjato voalohany,assets/audio/chapitre2.aac
+4,1,4,3,,Ny fihemorana,assets/audio/chapitre3.aac
+5,1,5,4,,Ireo Vaudois,assets/audio/chapitre4.aac
+6,1,6,5,,Jean Wiclef,assets/audio/chapitre5.aac
+7,1,7,6,,Hus sy Jérôme,assets/audio/chapitre6.aac
+8,1,8,7,,Nisaraka tamin'i Roma i Lotera,assets/audio/chapitre7.aac
+9,1,9,8,,Lotera teo anatrehan'ny Filankevitry ny fanjakana foibe,assets/audio/chapitre8.mp3
+10,1,10,9,,Ilay mpanavao fivavahana Soisa,assets/audio/chapitre9.aac
+11,1,11,10,,Ny fandrosoan'ny fanavaozana ara-pivavahana tany Alemaina,assets/audio/chapitre10.aac
+12,1,12,11,,Fanoherana nataon’ny andriandahy,assets/audio/chapitre11.aac
+13,1,13,12,,Ny fanavaozana ara-pivavahana tany Frantsa,assets/audio/chapitre12.aac
+14,1,14,13,,Ny tany avaratra sy Skandinavia,assets/audio/chapitre13.aac
+15,1,15,14,,Ireo mpanavao fivavahana anglisy taty aoriana,assets/audio/chapitre14.aac
+16,1,16,15,,Ny baiboly sy ny tolom-piavotana frantsay,assets/audio/chapitre15.aac
+17,1,17,16,,Ireo mpivahinin’ny fahafahana,assets/audio/chapitre16.aac
+18,1,18,17,,Mpitondra hafatry ny maraina,assets/audio/chapitre17.aac
+19,1,19,18,,Mpanavao fivavahana amerikana,assets/audio/chapitre18.aac
+20,1,20,19,,Fahazavana ao anaty haizina,assets/audio/chapitre19.aac
+21,1,21,20,,Fifohazana lehibe ara-pivavahana,assets/audio/chapitre20.aac
+22,1,22,21,,Hafatra fampitandremana notsipahina,assets/audio/chapitre21.aac
+23,1,23,22,,Ireo faminaniana tanteraka,assets/audio/chapitre22.aac
+24,1,24,23,,Inona ny fitoerana masina ?,assets/audio/chapitre23.aac
+25,1,25,24,,Ao amin’ny masina indrindra,assets/audio/chapitre24.aac
+26,1,26,25,,Ny lalàn’andriamanitra tsy azo ovàna,assets/audio/chapitre25.aac
+27,1,27,26,,Fanavaozana tsy maintsy ilaina,assets/audio/chapitre26.aac
+28,1,28,27,,Fifohazana moderna,assets/audio/chapitre27.aac
+29,1,29,28,,Eo am-piatrehana ny tantaram-piainantsika,assets/audio/chapitre28.aac
+30,1,30,29,,Ny niavian'ny ratsy,assets/audio/chapitre29.aac
+31,1,31,30,,Fifandrafiana eo amin’ny olombelona sy satana,assets/audio/chapitre30.aac
+32,1,32,31,,Ny anjely tsara sy ny fanahy ratsy,assets/audio/chapitre31.aac
+33,1,33,32,,Ireo fandrik'i satana,assets/audio/chapitre32.aac
+34,1,34,33,,Ilay fitaka lehibe voalohany,assets/audio/chapitre33.aac
+35,1,35,34,,Afaka hifanerasera amintsika ve ny maty ?,assets/audio/chapitre34.aac
+36,1,36,35,,Tandindomin-doza ve ny fahafahana hivavaka araka ny fieritreretana ?,assets/audio/chapitre35.aac
+37,1,37,36,,Mananontanona ny fifandonana farany,assets/audio/chapitre36.aac
+38,1,38,37,,Fiarovana azo antoka,assets/audio/chapitre37.aac
+39,1,39,38,,Ny fampitandremana farany,assets/audio/chapitre38.aac
+40,1,40,39,,Ny andro fahoriana,assets/audio/chapitre39.aac
+41,1,41,40,,Fanafahana ny vahoakan’Andriamanitra,assets/audio/chapitre40.aac
+42,1,42,41,,Misaona ny tany,assets/audio/chapitre41.aac
+43,1,43,42,,Mifarana ny ady,assets/audio/chapitre42.aac
